@@ -7,7 +7,7 @@ If you’re a student, recent grad, or early‑career engineer, this is meant to
 
 All roles are surfaced through **[Hirebase](https://www.hirebase.org/)**, which keeps the underlying feed fresh and searchable.
 
-> Snapshot window: roughly the **last 14 days** of new‑grad / early‑career SWE postings (current slice generated 2026‑05‑12).
+> Snapshot window: roughly the **last 14 days** of new‑grad / early‑career SWE postings (current slice generated **2026‑06‑06** from ~400 raw jobs → ~350 curated candidates).
 
 ---
 
@@ -15,43 +15,46 @@ All roles are surfaced through **[Hirebase](https://www.hirebase.org/)**, which 
 
 ### 🧰 Tech Stack Pulse (Last ~14 Days)
 
-Based on **~405 SWE‑ish, 0–2 YOE roles** in the last two weeks, this is the rough shape of what stacks are actually showing up in new‑grad‑friendly postings:
+Based on a few hundred SWE‑ish, 0–2 YOE roles in the last two weeks, this is the rough shape of what stacks are actually showing up in new‑grad‑friendly postings:
 
 | 🔧 Tech | Approx. share of new‑grad SWE postings |
 | --- | --- |
-| Python | ███░░░░░░░░ (~18–20%) |
-| Java | ██░░░░░░░░░ (~14–16%) |
-| C++ | █░░░░░░░░░░ (~6–8%) |
-| JavaScript | █░░░░░░░░░░ (~6–8%) |
-| React | █░░░░░░░░░░ (~6–8%) |
-| Kubernetes | █░░░░░░░░░░ (~6–7%) |
-| AWS | █░░░░░░░░░░ (~5–6%) |
-| Git | █░░░░░░░░░░ (~5–6%) |
-| Docker | █░░░░░░░░░░ (~5–6%) |
-| Linux | █░░░░░░░░░░ (~4–5%) |
-| C# | █░░░░░░░░░░ (~4–5%) |
-| TypeScript | █░░░░░░░░░░ (~4–5%) |
+| Python | ███░░░░░░░░ (~5%) |
+| Java | ██░░░░░░░░░ (~4%) |
+| JavaScript | █░░░░░░░░░░ (~3%) |
+| Docker | █░░░░░░░░░░ (~3%) |
+| AWS | █░░░░░░░░░░ (~2%) |
+| React | █░░░░░░░░░░ (~2%) |
+| Kubernetes | █░░░░░░░░░░ (~2%) |
+| C++ | █░░░░░░░░░░ (~2%) |
+| Git | █░░░░░░░░░░ (~2%) |
+| TypeScript | █░░░░░░░░░░ (~2%) |
+| C# | ░░░░░░░░░░ (~2%) |
+| PostgreSQL | ░░░░░░░░░░ (~2%) |
+| Azure | ░░░░░░░░░░ (~2%) |
+| GCP | ░░░░░░░░░░ (~1%) |
+| SQL | ░░░░░░░░░░ (~1%) |
 
-This slice looks a lot like recent weeks, with a few nudges:
+The pattern this week is very familiar, with a bit more **Rust and systems‑adjacent work** peeking through:
 
-- **Python and Java** are still doing most of the heavy lifting – they show up across classic product teams, infra, and data/ML‑adjacent roles.
-- The web stack is firmly in the picture: **JavaScript/TypeScript + React** sits in the same band as C++ and Kubernetes, especially for full‑stack and platform‑UI work.
-- **Cloud and containers** (AWS, Kubernetes, Docker, Linux) are now essentially table stakes. Even “plain” application roles expect you to be comfortable shipping into some kind of cloud/CI/CD world.
-- C# and .NET show up in a healthy slice of fintech/enterprise openings, particularly in London and other European hubs.
+- **Python and Java** still anchor a huge chunk of new‑grad SWE postings across product, infra, and data‑adjacent teams.
+- The web stack is everywhere: **JavaScript/TypeScript + React** show up in everything from fintech dashboards to internal tooling.
+- **Cloud and containers** (AWS, Kubernetes, Docker, Linux) remain table stakes; almost every serious role assumes you’re at least comfortable deploying into some CI/CD‑driven environment.
+- There’s a quiet uptick in **Rust, C++ and embedded‑ish roles**, especially around trading systems, sports analytics, and IoT/telecom.
 
-If you’re deciding where to invest time, a **Python or Java backend plus React/TypeScript and basic cloud fluency** still maps cleanly onto what hiring managers are actually asking for.
+If you’re deciding where to invest time, a **Python or Java backend plus React/TypeScript and basic cloud fluency** still maps very cleanly onto what hiring managers are actually asking for.
 
 ---
 
 ### 💸 Rough Comp by Region (New‑Grad‑Friendly SWE)
 
-This 14‑day slice finally has a handful of structured salary bands (think **US new‑grad offers in the low‑to‑mid $100ks** and more modest but well‑specified ranges in Europe and LATAM). Coverage is still patchy, so treat this as a **weather report, not a contract**:
+This 14‑day slice has a modest handful of structured salary bands (US defense and automotive tech, UK/Europe fintech, a few remote‑first postings). Coverage is still patchy and a few entries are clearly mis‑scaled, so treat this as a **weather report, not a contract**:
 
 | 🌍 Region | Typical band (base/TC) | Notes |
 | --- | --- | --- |
-| US / Canada | Roughly **high‑five to low‑six figures** | New‑grad SWE roles at brand‑name consumer companies (Airbnb‑tier) cluster around the ~$130k base mark, with equity pushing total comp higher. Smaller companies and lower‑cost regions sit below that but still comfortably into six‑figure TC once benefits are included. |
-| Europe / UK | Roughly **£60k–£85k equivalent** | London and major EU hubs often advertise clear ranges in this band for grad/junior SWE roles, with some outliers higher for very specialized work. |
-| Emerging markets / LATAM | Roughly **local‑market competitive**, often **$40k–$80k equivalent** | Remote‑first infra teams (e.g., connectivity and fintech) are increasingly explicit about USD‑pegged bands for junior engineers, but ranges still vary a lot by country and company stage. |
+| US / Canada | Roughly **high‑five to low‑six figures** | New‑grad SWE roles at brand‑name and growth‑stage companies cluster around the ~$110k–$140k equivalent once you normalize for hourly/contractor setups. Equity and bonuses nudge total comp higher at the usual big‑tech names. |
+| Europe / UK | Roughly **£55k–£85k / €40k–€70k equivalent** | London and major EU hubs (Amsterdam, Berlin, Barcelona, Budapest, etc.) often advertise bands in this range for grad/junior SWE roles, with fintech and infra‑heavy teams on the higher end. |
+| Emerging markets / LATAM | Roughly **local‑market competitive**, often **$35k–$70k equivalent** | Remote‑first infra and fintech teams are increasingly explicit about USD‑pegged bands for junior engineers, but ranges still vary a lot by country, seniority, and company stage. |
 
 Location, equity, and company stage still move individual offers a lot. The point here is less “guess your exact salary” and more **“sanity‑check if an offer is in the right ballpark for a new‑grad SWE.”**
 
@@ -81,138 +84,130 @@ Five roles that look especially strong right now across mentorship, impact, and 
 
 > All application links route through Hirebase job pages, using the company and job slugs from the latest dataset.
 
-### 1. Airbnb – Software Engineer, Airbnb – New Grad 💼🎓💻🧪
+### 1. Abound – Software Engineer Graduate 💼🎓💻📊🏙️
 
-- **Location:** San Francisco, CA or Seattle, WA, United States (🏙️)
-- **Stack:** Java, Scala, Ruby/Rails, C++, SQL, JavaScript, plus growing **AI/ML and LLM‑powered features**.
-- **Why it stands out:** A true **generalist product SWE** seat at a consumer company that actually talks about AI as part of the work, not just as buzzwords. You’re shipping core product features, fixing real bugs, and getting early exposure to how large‑scale systems and LLM‑backed experiences are built.
-- **Apply:** [Apply](https://www.hirebase.org/company/airbnb/jobs/software-engineer-airbnb-new-grad-936fe840)
-
----
-
-### 2. GetYourGuide – Associate Software Engineer 💼🎓💻🧪
-
-- **Location:** Zurich, Switzerland (with hubs in Berlin, New York, Bangkok) (🏙️)
-- **Stack:** Kotlin/Java/Scala on the backend; **React.js, Next.js, TypeScript, CSS** on the front; heavy use of **Claude, OpenAI APIs, and Lovable** in the toolchain.
-- **Why it stands out:** A junior role that is **explicitly honest about AI‑assisted development**. You’re working on customer‑facing travel discovery and booking, using modern web and backend stacks, in a team that expects you to ship, own things, and use AI tools thoughtfully—not as a gimmick.
-- **Apply:** [Apply](https://www.hirebase.org/company/getyourguide/jobs/associate-software-engineer-da86fc68)
+- **Location:** London, UK (hybrid, 3 days in office) (🏙️)
+- **Stack:** Python, FastAPI, Postgres/MySQL, modern backend APIs.
+- **Why it stands out:** This is a true **graduate‑track fintech role** where you rotate through teams and see the full loop from feature ideas to production. Abound’s whole thesis is that credit decisions should pay attention to someone’s real financial life, not just a legacy score, so the problems are meaty but understandable. The leveling is explicit (recent grads, 0–0 YOE), and the benefits are generous for a London fintech.
+- **Apply:** [Apply](https://www.hirebase.org/company/getabound/jobs/software-engineer-graduate-76a171fd)
 
 ---
 
-### 3. Telnyx – Junior Software Engineer, Python 💼🎓⚙️🌍
+### 2. Toyota Connected North America – Software Engineer, Entry Level 💼🎓💻🏙️
 
-- **Location:** Remote across Argentina, Brazil, Colombia, Chile, Bolivia, Mexico (🌍)
-- **Stack:** Python (FastAPI/aiohttp/Flask/Django), PostgreSQL, SQLAlchemy, RabbitMQ/Kafka, Docker, Kubernetes, Consul, Prometheus, OpenTelemetry.
-- **Why it stands out:** This is an **edge‑of‑the‑network infra role** that still welcomes 1–2 YOE engineers. You’re building high‑performance microservices for global communications, dealing with latency and reliability, and getting hands‑on with modern observability and deployment tooling from day one.
-- **Apply:** [Apply](https://www.hirebase.org/company/telnyx/jobs/junior-software-engineer-python-c9fc751c)
-
----
-
-### 4. Motorola Solutions – Graduate Software Engineer 💼🎓⚙️
-
-- **Location:** Glasgow, United Kingdom (🏙️)
-- **Stack:** Java, Android, in‑house tooling (XSLT) for mission‑critical mobile apps.
-- **Why it stands out:** A **structured graduate program** pointed straight at real public‑safety systems. You’re joining an agile team building the Pronto mobile application used by frontline workers, with clear mentorship, benefits, and a tech stack that mixes Java, Android, and critical communications.
-- **Apply:** [Apply](https://www.hirebase.org/company/motorola-solutions/jobs/graduate-software-engineer-db7c1bbc)
+- **Location:** Plano, TX (hybrid) (🏙️)
+- **Stack:** Java, modern backend practices, distributed systems, cloud‑adjacent tooling.
+- **Why it stands out:** This is a **mobility‑focused entry‑level seat** inside Toyota’s connected‑car arm. The posting reads like the archetype of a great first job: clean code, SDLC fundamentals, agile collaboration, and a frankly wild benefits list (training budget, wellness stipend, hackathons, vehicle discounts). If you want a stable, well‑resourced environment to get your reps in, this is a strong option.
+- **Apply:** [Apply](https://www.hirebase.org/company/toyota-connected-north-america/jobs/software-engineer-entry-level-b7da1577)
 
 ---
 
-### 5. JUMO – Junior Software Engineer 💼🎓💻⚙️🌍
+### 3. Wonderflow – Junior Software Engineer (Data Platform) 💼🎓⚙️📊🏙️
 
-- **Location:** Remote from Kenya, Portugal, or South Africa (🌍)
-- **Stack:** Kotlin/Java/Scala, Spring Boot, **TypeScript + React**, Docker, Kubernetes, Kafka/Flink, Datadog, AWS.
-- **Why it stands out:** A junior role on a **banking‑as‑a‑service platform** that actually talks about high‑volume/low‑latency services. If you want to grow into distributed systems and fintech infra from Africa or Europe, this is a strong mix of modern tooling, remote‑first culture, and real production load.
-- **Apply:** [Apply](https://www.hirebase.org/company/jumo/jobs/junior-software-engineer-1c411561)
+- **Location:** Trento, Italy (hybrid) (🏙️)
+- **Stack:** Node.js, JavaScript/TypeScript, SQL, Linux/Unix, AWS‑style cloud ops.
+- **Why it stands out:** Wonderflow runs a global **Voice‑of‑Customer analytics platform**, and this role drops you directly onto the data infrastructure that keeps it alive. You start by owning concrete, production‑facing pieces (AWS accounts, platform support) with explicit mentorship and a path toward deeper platform work. Great fit if you like the idea of being “on call for the data pipes” rather than just writing another CRUD app.
+- **Apply:** [Apply](https://www.hirebase.org/company/wonderflow/jobs/junior-software-engineer-data-platform-79a92334)
+
+---
+
+### 4. Football Radar – Junior Software Engineer 💼🎓⚙️📊🏙️
+
+- **Location:** London, UK (hybrid) (🏙️)
+- **Stack:** Rust, TypeScript, Python, Scala, Docker, Kubernetes, modern web + data.
+- **Why it stands out:** If you love football and like the idea of your code driving **real‑time betting and prediction systems**, this is close to the dream. You work across a genuinely interesting stack (Rust backends, TS frontends, distributed systems in the cloud) with a team that mixes domain experts and engineers. It’s a commercial environment, but the problems are very much “applied math meets systems.”
+- **Apply:** [Apply](https://www.hirebase.org/company/football-radar-ltd/jobs/junior-software-engineer-d7dbbd2b)
+
+---
+
+### 5. Kollabio – Junior Full‑Stack Software Engineer 💼🎓💻🌍🛂
+
+- **Location:** Brambleton, VA, US (hybrid with strong remote habits) (🏙️/🌍)
+- **Stack:** TypeScript/JavaScript, React or Vue, NestJS, modern web APIs, AI coding assistants (ChatGPT, Claude, Copilot).
+- **Why it stands out:** Kollabio is a **small design + engineering firm** doing AI‑infused work for federal and enterprise clients. The posting is unusually honest about what they want in a junior dev: 1–2 YOE, real experience shipping React/Vue components, and curiosity about AI/LLM tooling. Visa sponsorship is explicitly available, and the benefits are serious for a 2–10 person shop.
+- **Apply:** [Apply](https://www.hirebase.org/company/kollabio/jobs/junior-full-stack-software-engineer-acb2aab3)
 
 ---
 
 ## 🔦 Weekly Spotlight
 
-### "Real New‑Grad Roles With Grown‑Up Surface Area"
+### "AI‑Flavored Early‑Career Seats That Still Prioritize Fundamentals"
 
-This week’s slice repeats a pattern that’s been emerging for a while: the best early‑career roles **aren’t hiding you in a corner project**. They put you on real surfaces and trust that you can grow into the responsibility.
+This week’s slice has a clear through‑line: a lot of the good junior roles are **AI‑adjacent**, but they’re still hiring for fundamentals, not prompt‑engineering wizardry.
 
-At **Airbnb**, that means shipping features into a product that already has global scale, with AI‑powered experiences slowly threading through the stack. You’re not “the AI person,” but you’re close enough to see how LLMs, ranking, and recommendation logic actually get wired into real systems.
+At **Kollabio**, AI shows up as a practical tool – you’re expected to be comfortable with ChatGPT/Claude/Copilot, but the bar is still “you can build real components and understand HTTP.” **Wonderflow** and **Poppi Technologies** both put you on data and trading platforms where automation and ML are part of the story, but you’re on the hook for reliable services, not just model demos.
 
-At **GetYourGuide**, the emphasis is on **ownership plus AI‑native tooling**. The job description reads less like a training program and more like “come be a junior engineer on a serious travel marketplace, and by the way, we expect you to use Claude/OpenAI/Lovable as part of the way you work.”
+Even outside of Europe/US fintech, you see the same pattern: **Football Radar** wants people who are happy working in Rust and Scala on distributed systems, and **Leidos** explicitly calls out using generative AI inside a very traditional defense‑sector stack. The common thread is that teams are starting to expect juniors to treat AI as part of the toolbox – while still caring a lot about clean code, testing, and being a good teammate.
 
-Meanwhile, roles like **Telnyx** and **JUMO** are a reminder that you can have a fully remote, infra‑heavy early career that’s still junior‑friendly. You’re dealing with distributed systems, observability, and reliability problems that would have been "mid‑level only" a few cycles ago.
-
-And on the more traditional side, **Motorola Solutions’ graduate program** shows that not all “big company grad schemes” are fluff. There’s something underrated about learning Java and Android on a team whose software literally sits in the hands of first responders.
-
-A good question to ask as you read through postings this week: *“Where does my code actually live in the system, and who would notice if it broke?”* The stronger roles answer that clearly.
+If you’ve been splitting your time between LeetCode, side projects, and playing with LLMs, this is actually good news: you don’t have to pretend the AI stuff doesn’t exist, but you also don’t have to be “the AI person” to be a strong candidate.
 
 ---
 
-### Honorable Mentions
+### Honorable Mentions (Early‑Career Friendly & Worth a Look)
 
-A wider set of roles that are clearly early‑career‑friendly and broaden the mix of stacks, regions, and company sizes.
+> Roughly 20 more roles that broaden the mix of stacks, regions, and company types. All links go through Hirebase.
 
-- **Airbnb – iOS Software Engineer, Airbnb – New Grad** 💼🎓💻🏙️ · San Francisco, CA / Seattle, WA, United States
-  - Swift / SwiftUI / UIKit on quality‑of‑experience and reputation surfaces. Great if you want your early career to be **pure mobile** while still tied to real product metrics.
-  - [Apply](https://www.hirebase.org/company/airbnb/jobs/ios-software-engineer-airbnb-new-grad-be1a71b2)
+- **Kigen – Graduate Software Engineer** 💼🎓⚙️🏙️ · Noida, India  
+  Embedded SIM/eSIM/iSIM tooling in an IoT‑heavy company. Great fit if you like security, cryptography, and connectivity more than consumer apps.  
+  [Apply](https://www.hirebase.org/company/kigen/jobs/graduate-software-engineer-1ab2ef7a)
 
-- **BlackRock – Associate Software Engineer (C#)** 💼🎓💻🏙️ · London, United Kingdom
-  - C#, .NET, MS SQL Server, TypeScript, and cloud‑native services inside the **Aladdin** platform. A solid entry point into large‑scale finance and data‑heavy systems.
-  - [Apply](https://www.hirebase.org/company/blackrock/jobs/associate-software-engineer-c-99709427)
+- **Gentrack – Software Engineer Junior** 💼🎓💻🏙️ · Pune, India  
+  Enterprise utilities and airports platform work with a big focus on code quality, customer‑facing projects, and long‑term growth inside a global product company.  
+  [Apply](https://www.hirebase.org/company/gentrack/jobs/software-engineer-junior-d7dd858e)
 
-- **Insight Enterprises (SADA) – Associate Cloud Platform Engineer** 💼🎓⚙️🌍 · Remote from Yerevan, Armenia
-  - GCP, Docker, virtualization, and cloud architecture basics. A rare cloud‑infra role that explicitly says **no prior professional experience required** as long as you’ve done the work to get certified.
-  - [Apply](https://www.hirebase.org/company/insight-enterprises/jobs/associate-cloud-platform-engineer-sada-7d6572c8)
+- **Wonderflow – Junior Software Engineer (Data Platform)** 💼🎓⚙️📊🏙️ · Trento, Italy  
+  Also in Top 5, but worth bookmarking if you want your first role to sit on real data infrastructure.  
+  [Apply](https://www.hirebase.org/company/wonderflow/jobs/junior-software-engineer-data-platform-79a92334)
 
-- **Renesas Electronics – Junior Software Engineer** 💼🎓⚙️🏙️ · Lviv, Ukraine
-  - C++11, hardware interfaces (UART/SPI/I2C), and debugging on real devices. Great if you want your first role to be **embedded‑leaning** rather than pure web.
-  - [Apply](https://www.hirebase.org/company/renesas-electronics/jobs/junior-software-engineer-4d46268a)
+- **Football Radar – Junior Software Engineer** 💼🎓⚙️📊🏙️ · London, UK  
+  Also in Top 5; dream slot if you want to mix sports analytics with serious systems work.  
+  [Apply](https://www.hirebase.org/company/football-radar-ltd/jobs/junior-software-engineer-d7dbbd2b)
 
-- **Semperis – Junior Software Engineer, Platform** 💼🎓⚙️🏙️ · Dublin, Ireland
-  - Platform work in identity/security‑adjacent systems. Strong option if you want to grow into **defensive infrastructure** and enterprise security tooling.
-  - [Apply](https://www.hirebase.org/company/semperis/jobs/junior-software-engineer-platform-92033690)
+- **Poppi Technologies – Junior Software Engineer** 💼🎓⚙️🏙️ · Valenzano, Italy  
+  Fintech startup applying AI to trading and investment decisions. You’re working on low‑latency, high‑availability microservices in a very small, technical team.  
+  [Apply](https://www.hirebase.org/company/poppi-technologies/jobs/junior-software-engineer-6f268a3c)
 
-- **Boeing – Associate AvionX Software Engineer** 💼🎓⚙️🏙️ · Gdańsk, Poland
-  - Avionics software, safety‑critical workflows, and high‑reliability systems. Expect a lot of process, but also **serious engineering discipline** you can reuse anywhere.
-  - [Apply](https://www.hirebase.org/company/boeing/jobs/associate-avionx-software-engineer-8c28f217)
+- **Gravity (Taboola) – Junior Software Engineer** 💼🎓💻🏙️ · Budapest, Hungary  
+  Backend engineering in a high‑throughput advertising system (Java, Spring, Kafka, React, SQL/NoSQL). Strong crash course in large‑scale performance work.  
+  [Apply](https://www.hirebase.org/company/gravity/jobs/junior-software-engineer-7ee2c868)
 
-- **SAP – Associate Platform Engineer** 💼🎓⚙️🏙️ · Prague, Czech Republic
-  - Platform engineering in a classic enterprise environment with modern cloud tooling. Good if you want a **big‑company view of platforms and services** early in your career.
-  - [Apply](https://www.hirebase.org/company/sap/jobs/associate-platform-engineer-4d804890)
+- **Leidos – Junior Software Engineer (Defense Sector)** 💼🎓⚙️🏙️ · Arlington/Alexandria, VA, US  
+  Java/Rust/JavaScript + React in a defense context, with explicit use of CI/CD and generative AI tools. Good fit if you want cleared‑work experience early in your career.  
+  [Apply](https://www.hirebase.org/company/leidos/jobs/junior-software-engineer-r-00184572)
 
-- **AVEVA – Junior Software Engineer** 💼🎓💻🏙️ · Derry/Londonderry or Cambridge, United Kingdom
-  - Industrial software and SaaS for energy and infrastructure clients. Nice mix of **B2B product work and modern engineering practices**.
-  - [Apply](https://www.hirebase.org/company/aveva/jobs/junior-software-engineer-19fc120f)
+- **Toyota Connected North America – Software Engineer, Entry Level** 💼🎓💻🏙️ · Plano, TX, US  
+  Also in Top 5, but if you want a well‑funded environment with great mentorship and benefits, this is a standout.  
+  [Apply](https://www.hirebase.org/company/toyota-connected-north-america/jobs/software-engineer-entry-level-b7da1577)
 
-- **Covalent Networks – Junior Software Engineer (Ruby)** 💼🎓💻🌍 · Remote, United States
-  - Ruby, Rails‑style product development, and a lot of direct exposure to customer‑facing features. A good fit if you want to learn in a **smaller‑team, fast‑feedback** environment.
-  - [Apply](https://www.hirebase.org/company/covalent-networks/jobs/junior-software-engineer-ruby-55f64d89)
+- **Abound – Software Engineer Graduate** 💼🎓💻📊🏙️ · London, UK  
+  Also in Top 5; if you’re fintech‑curious and comfortable with Python, this is a great “learn the industry from the inside” slot.  
+  [Apply](https://www.hirebase.org/company/getabound/jobs/software-engineer-graduate-76a171fd)
 
-- **Smadex – Junior Software Engineer** 💼🎓💻🏙️ · Barcelona, Spain
-  - Adtech‑flavored engineering with exposure to high‑volume systems and experimentation. Ideal if you want to **see real‑time systems and bidding logic** early.
-  - [Apply](https://www.hirebase.org/company/smadex/jobs/junior-software-engineer-f45bed20)
+- **Kollabio – Junior Full‑Stack Software Engineer** 💼🎓💻🌍🛂 · Brambleton, VA, US  
+  Also in Top 5, but called out again because it’s rare to see a tiny consultancy this explicit about mentorship, AI tools, and visa options.  
+  [Apply](https://www.hirebase.org/company/kollabio/jobs/junior-full-stack-software-engineer-acb2aab3)
 
-- **Beghou Consulting – Associate Software Developer, Application Security** 💼🎓⚙️🏙️ · Hyderabad, India
-  - Python, OWASP tooling, and secure SDLC practices. A strong pick if you’re drawn to **application security** but still want to write code every day.
-  - [Apply](https://www.hirebase.org/company/beghou-consulting/jobs/associate-software-developer-application-security-1b363a20)
+- **C2FO – Software Engineer II (Full‑Stack)** 💼🎓💻🏙️ · Noida, India  
+  A 2‑year‑experience seat that’s a realistic stretch for strong new grads; heavy focus on ownership, estimation, and improving the codebase at scale.  
+  [Apply](https://www.hirebase.org/company/c2fo/jobs/software-engineer-ii-full-stack-developer-remote-f4a6b5a0)
 
-- **Sony Interactive Entertainment – Software Engineer II (Games)** 💼🎓💻🏙️ · San Mateo, CA, United States
-  - Gameplay and platform work on PlayStation‑adjacent systems. It’s labeled "Engineer II" but the responsibilities line up well with a **stretch new‑grad move** for someone who’s lived deep in game dev.
-  - [Apply](https://www.hirebase.org/company/sony-interactive-entertainment/jobs/software-engineer-ii-58c3e809)
+- **Gentrack – Delivery Engineering, Junior SWE** 💼🎓💻🏙️ · Pune, India  
+  Customer‑facing delivery work inside a larger product org; great if you like the mix of implementation, analysis, and stakeholder time.  
+  [Apply](https://www.hirebase.org/company/gentrack/jobs/software-engineer-junior-d7dd858e)
 
-- **PTC – Junior Software Engineer** 💼🎓💻🏙️ · Foster City, CA, United States
-  - Commercial B2B software with a strong product engineering culture. Good if you want a **West Coast tech job** that isn’t purely consumer or ad‑driven.
-  - [Apply](https://www.hirebase.org/company/ptc/jobs/junior-software-engineer-8f285bed)
+- **Kigen – Graduate SWE (Operational Engineering)** 💼🎓⚙️🏙️ · Noida, India  
+  Operational engineering, profile development, and customer support for connectivity products—nice if you want both hands‑on tech and user interaction.  
+  [Apply](https://https://www.hirebase.org/company/kigen/jobs/graduate-software-engineer-1ab2ef7a)
 
-- **Kaseware – Associate Software Engineer** 💼🎓💻🏙️ · Denver, CO, United States
-  - Investigations and intelligence software for public‑safety and security customers. A nice mix of **mission‑driven work and modern web stack**.
-  - [Apply](https://www.hirebase.org/company/kaseware-inc/jobs/associate-software-engineer-61bb20d8)
+- **Poppi Technologies – Junior SWE (Trading Systems)** 💼🎓⚙️🏙️ · Valenzano, Italy  
+  Listed above, but emphasizing again: great choice if you’re excited by trading systems, low‑latency code, and a very small AI‑heavy fintech team.  
+  [Apply](https://www.hirebase.org/company/poppi-technologies/jobs/junior-software-engineer-6f268a3c)
 
-- **State Street – Software Engineer, Senior Associate** 💼🎓💻🏙️ · Burlington, MA, United States
-  - Java, data platforms, and large‑scale financial systems. A realistic **stretch role** if you’ve had internships or serious projects and want to be pushed beyond "pure new grad" expectations.
-  - [Apply](https://www.hirebase.org/company/state-street/jobs/software-engineer-senior-associate-36e70311)
+- **Gravity – Junior SWE (Advertising Systems)** 💼🎓💻🏙️ · Budapest, Hungary  
+  Also above, but if you want a first job where performance actually matters and you like JVM stacks, this is a strong pick.  
+  [Apply](https://www.hirebase.org/company/gravity/jobs/junior-software-engineer-7ee2c868)
 
-- **Mistral AI – Applied AI, Fullstack SWE (Critical & Sovereign Institutions)** 💼📊⚙️🏙️ · Paris, France
-  - Python, TypeScript, React/Next.js, GenAI models, and deep collaboration with researchers. This is more **2+ YOE stretch** than pure new grad, but if you’ve been living and breathing LLM apps already, it’s one of the more interesting applied‑AI seats out there.
-  - [Apply](https://www.hirebase.org/company/mistral-ai/jobs/applied-ai-fullstack-software-engineer-critical-and-sovereign-institutions-paris-1929a500)
-
-This isn’t an exhaustive list – the underlying dataset has many more – but it should give you a feel for the range of good options across regions and stacks.
+That’s still just a slice of the 350‑ish candidates from this run, but it should give you a sense of how broad the market is even within “new grad SWE.”
 
 ---
 
